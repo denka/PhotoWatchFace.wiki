@@ -1,6 +1,6 @@
 ## Upload new background image
 1. Go to Ftibit App on your phone to "Clock Faces"
-![Step 1](https://photos.app.goo.gl/ZJLJukyjFuk583y87)
+![Step 1](https://photos.app.goo.gl/rryr2YzXhpvQPCeZ8)
 2. Select Pic-me face, then Settings
 ![Step 2](https://photos.app.goo.gl/K7w1BsQx113QUoEM8)
 3. Select Pick a new Background Image
