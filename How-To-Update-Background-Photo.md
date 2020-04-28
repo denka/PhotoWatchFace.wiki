@@ -3,7 +3,7 @@
 2. Select Pic-me face, then Settings
 3. Select Pick a new Background Image
 
-## Troubleshoot
+## Troubleshooting
 ### When Heart Rate not appearing on top bar
 1. Go to your Fitbit Settings
 2. Scroll down to "Heart Rate: Enables heart data features" and confirm is set to "On"
