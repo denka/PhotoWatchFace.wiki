@@ -26,4 +26,4 @@
 
 ### Resize your photo
 This step should be done automatically by the app but there are reported issues when large files (images) are being used.
-It is possible the image is not being processed properly by the component and a little help providing a square image (300x300) helped some users.  
+It is possible the image is not being processed properly by the component and a little help providing a square image (300x300 ideally) helped some users.  
