@@ -23,3 +23,6 @@
 6. Once you see the Fitbit logo screen, release the buttons.
 7. Wait for a few seconds until the device vibrates. This signals that the reboot has been successful.
 8. check if the image was updated or try a new image change
+
+## Resize your photo
+It is possible to image is not being processed properly by the component and a little help providing a square image (300x300) helped some users.  
