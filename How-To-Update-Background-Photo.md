@@ -34,3 +34,6 @@ This worked for several users, I think is related with app cache:
 ### Resize your photo
 This step should be done automatically by the app but there are reported issues when large files (images) are being used.
 It is possible the image is not being processed properly by the component and a little help providing a square image (300x300 ideally) helped some users.  
+
+### For more troubleshooting:
+You can email me at denisse.wehner@gmail.com if you need more detailed instructions, you phone type and Fitbit type will help.
