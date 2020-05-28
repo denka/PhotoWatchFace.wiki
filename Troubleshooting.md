@@ -1,9 +1,8 @@
-## Troubleshooting
-### When Heart Rate not appearing on top bar
+## When Heart Rate not appearing on top bar
 1. Go to your Fitbit Settings
 2. Scroll down to "Heart Rate: Enables heart data features" and confirm is set to "On"
 
-### If image not updating or settings not applied
+## If image not updating or settings not applied
 ### Sync phone and watch
 1. Let's be sure Bluetooth is connected on your phone your Fitbit Versa is syncing
 2. run "Sync now" on your phone Fitbit app
@@ -30,5 +29,5 @@ This worked for several users, I think is related with app cache:
 This step should be done automatically by the app but there are reported issues when large files (images) are being used.
 It is possible the image is not being processed properly by the component and a little help providing a square image (300x300 ideally) helped some users.  
 
-### For more troubleshooting:
+## For more troubleshooting:
 You can email me at denisse.wehner@gmail.com if you need more detailed instructions, you phone type and Fitbit type will help.
